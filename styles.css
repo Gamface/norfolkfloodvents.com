@@ -93,7 +93,17 @@ nav a:hover { color: #fff; text-decoration: underline; text-underline-offset: 5p
 .form-status.error { color: #a32920; }
 .form-note { text-align: center; font-size: 0.88rem; margin-top: 18px; }
 
+/* Privacy policy */
+.back-link { margin-left: auto; color: #d7efe4; font-weight: 600; }
+.policy { max-width: 760px; }
+.policy h1 { font-size: 2.3rem; margin-bottom: 8px; }
+.policy h2 { font-size: 1.35rem; text-align: left; margin: 36px 0 10px; }
+.policy p, .policy ul { margin-bottom: 14px; }
+.policy ul { padding-left: 22px; color: var(--text); }
+.policy li { margin-bottom: 6px; }
+
 /* Footer */
+.footer a { color: #d7efe4; }
 .footer { background: #122a26; padding: 48px 0 32px; }
 .footer .logo { margin-bottom: 16px; }
 .footer p { color: #a9d3c2; font-size: 0.9rem; }
